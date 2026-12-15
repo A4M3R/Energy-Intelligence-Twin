@@ -1,0 +1,2 @@
+Model,Validation_MAE,Validation_RMSE,Test_MAE,Test_RMSE,Training_Rows,Validation_Rows,Test_Rows
+Random Forest,3.554019901046984,5.2765424031912485,3.250725533801019,4.958757926421786,4570,979,980

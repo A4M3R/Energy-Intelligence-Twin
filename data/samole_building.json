@@ -1,0 +1,213 @@
+
+{
+  "building_name": "Energy Intelligence Tower",
+  "floors": [
+    {
+      "name": "Ground Floor",
+      "rooms": [
+        {
+          "id": "reception",
+          "name": "Reception",
+          "x": 0,
+          "y": 0,
+          "width": 5,
+          "height": 4,
+          "appliances": [
+            {
+              "name": "LED Lights",
+              "power_w": 20,
+              "quantity": 6,
+              "hours_per_day": 10
+            },
+            {
+              "name": "Air Conditioner",
+              "power_w": 1500,
+              "quantity": 1,
+              "hours_per_day": 8
+            }
+          ]
+        },
+        {
+          "id": "cafeteria",
+          "name": "Cafeteria",
+          "x": 5,
+          "y": 0,
+          "width": 7,
+          "height": 5,
+          "appliances": [
+            {
+              "name": "Refrigerator",
+              "power_w": 200,
+              "quantity": 2,
+              "hours_per_day": 12
+            },
+            {
+              "name": "Microwave",
+              "power_w": 1200,
+              "quantity": 1,
+              "hours_per_day": 1
+            }
+          ]
+        },
+        {
+          "id": "conference",
+          "name": "Conference Room",
+          "x": 0,
+          "y": 4,
+          "width": 5,
+          "height": 4,
+          "appliances": [
+            {
+              "name": "Projector",
+              "power_w": 300,
+              "quantity": 1,
+              "hours_per_day": 4
+            },
+            {
+              "name": "LED Lights",
+              "power_w": 20,
+              "quantity": 8,
+              "hours_per_day": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "First Floor",
+      "rooms": [
+        {
+          "id": "open_office",
+          "name": "Open Office",
+          "x": 0,
+          "y": 0,
+          "width": 8,
+          "height": 6,
+          "appliances": [
+            {
+              "name": "Desktop Computers",
+              "power_w": 200,
+              "quantity": 20,
+              "hours_per_day": 8
+            },
+            {
+              "name": "Air Conditioner",
+              "power_w": 2000,
+              "quantity": 2,
+              "hours_per_day": 8
+            }
+          ]
+        },
+        {
+          "id": "meeting_room",
+          "name": "Meeting Room",
+          "x": 8,
+          "y": 0,
+          "width": 5,
+          "height": 5,
+          "appliances": [
+            {
+              "name": "Display",
+              "power_w": 150,
+              "quantity": 2,
+              "hours_per_day": 5
+            },
+            {
+              "name": "LED Lights",
+              "power_w": 20,
+              "quantity": 6,
+              "hours_per_day": 8
+            }
+          ]
+        },
+        {
+          "id": "manager_cabin",
+          "name": "Manager Cabin",
+          "x": 8,
+          "y": 5,
+          "width": 5,
+          "height": 4,
+          "appliances": [
+            {
+              "name": "Laptop",
+              "power_w": 65,
+              "quantity": 1,
+              "hours_per_day": 8
+            },
+            {
+              "name": "Air Conditioner",
+              "power_w": 1200,
+              "quantity": 1,
+              "hours_per_day": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second Floor",
+      "rooms": [
+        {
+          "id": "development_lab",
+          "name": "Development Lab",
+          "x": 0,
+          "y": 0,
+          "width": 8,
+          "height": 5,
+          "appliances": [
+            {
+              "name": "Workstations",
+              "power_w": 250,
+              "quantity": 12,
+              "hours_per_day": 8
+            },
+            {
+              "name": "Air Conditioner",
+              "power_w": 2000,
+              "quantity": 2,
+              "hours_per_day": 8
+            }
+          ]
+        },
+        {
+          "id": "server_room",
+          "name": "Server Room",
+          "x": 8,
+          "y": 0,
+          "width": 5,
+          "height": 5,
+          "appliances": [
+            {
+              "name": "Servers",
+              "power_w": 500,
+              "quantity": 6,
+              "hours_per_day": 24
+            },
+            {
+              "name": "Cooling System",
+              "power_w": 2500,
+              "quantity": 1,
+              "hours_per_day": 24
+            }
+          ]
+        },
+        {
+          "id": "storage",
+          "name": "Storage",
+          "x": 0,
+          "y": 5,
+          "width": 8,
+          "height": 3,
+          "appliances": [
+            {
+              "name": "LED Lights",
+              "power_w": 20,
+              "quantity": 4,
+              "hours_per_day": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

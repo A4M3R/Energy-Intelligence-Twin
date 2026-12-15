@@ -1,0 +1,127 @@
+{
+    "building_name": "Energy Intelligence Tower",
+    "floors": [
+      {
+        "floor": 1,
+        "name": "Ground Floor",
+        "rooms": [
+          {
+            "name": "Reception",
+            "x": 0,
+            "y": 0,
+            "width": 4,
+            "height": 3,
+            "appliances": [
+              {"name": "LED Lights", "quantity": 6, "power_w": 12, "hours_per_day": 10},
+              {"name": "Air Conditioner", "quantity": 1, "power_w": 1500, "hours_per_day": 8}
+            ]
+          },
+          {
+            "name": "Conference Room",
+            "x": 4,
+            "y": 0,
+            "width": 5,
+            "height": 3,
+            "appliances": [
+              {"name": "LED Lights", "quantity": 8, "power_w": 12, "hours_per_day": 8},
+              {"name": "Projector", "quantity": 1, "power_w": 300, "hours_per_day": 4},
+              {"name": "Air Conditioner", "quantity": 2, "power_w": 1500, "hours_per_day": 6}
+            ]
+          },
+          {
+            "name": "Cafeteria",
+            "x": 0,
+            "y": 3,
+            "width": 9,
+            "height": 4,
+            "appliances": [
+              {"name": "Refrigerator", "quantity": 2, "power_w": 200, "hours_per_day": 24},
+              {"name": "Microwave", "quantity": 2, "power_w": 1200, "hours_per_day": 1},
+              {"name": "LED Lights", "quantity": 10, "power_w": 12, "hours_per_day": 8}
+            ]
+          }
+        ]
+      },
+      {
+        "floor": 2,
+        "name": "First Floor",
+        "rooms": [
+          {
+            "name": "Office A",
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 4,
+            "appliances": [
+              {"name": "Desktop Computer", "quantity": 10, "power_w": 200, "hours_per_day": 8},
+              {"name": "LED Lights", "quantity": 10, "power_w": 12, "hours_per_day": 8},
+              {"name": "Air Conditioner", "quantity": 2, "power_w": 1500, "hours_per_day": 8}
+            ]
+          },
+          {
+            "name": "Office B",
+            "x": 5,
+            "y": 0,
+            "width": 4,
+            "height": 4,
+            "appliances": [
+              {"name": "Laptop", "quantity": 12, "power_w": 65, "hours_per_day": 8},
+              {"name": "Monitors", "quantity": 12, "power_w": 40, "hours_per_day": 8},
+              {"name": "LED Lights", "quantity": 8, "power_w": 12, "hours_per_day": 8}
+            ]
+          },
+          {
+            "name": "Server Room",
+            "x": 0,
+            "y": 4,
+            "width": 9,
+            "height": 3,
+            "appliances": [
+              {"name": "Server", "quantity": 4, "power_w": 500, "hours_per_day": 24},
+              {"name": "Cooling Unit", "quantity": 2, "power_w": 1000, "hours_per_day": 24}
+            ]
+          }
+        ]
+      },
+      {
+        "floor": 3,
+        "name": "Second Floor",
+        "rooms": [
+          {
+            "name": "Meeting Room",
+            "x": 0,
+            "y": 0,
+            "width": 4,
+            "height": 3,
+            "appliances": [
+              {"name": "LED Lights", "quantity": 6, "power_w": 12, "hours_per_day": 6},
+              {"name": "Air Conditioner", "quantity": 1, "power_w": 1500, "hours_per_day": 5},
+              {"name": "Projector", "quantity": 1, "power_w": 300, "hours_per_day": 2}
+            ]
+          },
+          {
+            "name": "Research Lab",
+            "x": 4,
+            "y": 0,
+            "width": 5,
+            "height": 4,
+            "appliances": [
+              {"name": "Workstation", "quantity": 8, "power_w": 350, "hours_per_day": 9},
+              {"name": "Air Conditioner", "quantity": 2, "power_w": 1500, "hours_per_day": 9}
+            ]
+          },
+          {
+            "name": "Storage Room",
+            "x": 0,
+            "y": 4,
+            "width": 9,
+            "height": 3,
+            "appliances": [
+              {"name": "LED Lights", "quantity": 4, "power_w": 12, "hours_per_day": 4},
+              {"name": "Exhaust Fan", "quantity": 2, "power_w": 60, "hours_per_day": 6}
+            ]
+          }
+        ]
+      }
+    ]
+  }
