@@ -18,7 +18,27 @@ An AI-powered energy intelligence platform designed to help residential, commerc
 Energy Intelligence Twin bridges the gap between traditional energy monitoring and predictive energy management.
 
 The platform combines historical electricity consumption data, machine learning models, appliance-level analytics and interactive building visualization to provide actionable insights into energy usage, operational costs and potential energy savings.
+## Dashboard Preview
 
+### Energy Consumption Forecasting
+
+ML-powered energy forecasting with peak consumption analysis and estimated electricity costs.
+
+![Energy Forecast](screenshots/forecast.png)
+
+### Interactive 3D Digital Twin
+
+Interactive building visualization with room-level energy estimates and energy intensity indicators.
+
+![Digital Twin](screenshots/digital-twin.png)
+
+### Room-Level Energy Analytics
+
+Detailed equipment-level consumption breakdown, estimated operating costs and energy distribution visualization.
+
+![Room Inspector](screenshots/room-inspector.png)
+
+---
 ## Key Features
 
 ### Energy Consumption Forecasting
